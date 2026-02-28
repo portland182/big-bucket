@@ -1,0 +1,11 @@
+! name: Block U.S. Government & Major Domains
+! description: Removes .com, .edu, .mil, .gov, .us, .fed.us, and U.S. state/city domains
+! public: false
+! author: Assistant
+
+$discard,site=*.com
+$discard,site=*.edu
+$discard,site=*.mil
+$discard,site=*.gov
+$discard,site=*.us
+$discard,site=*.fed.us
